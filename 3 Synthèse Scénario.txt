@@ -1,0 +1,125 @@
+﻿Synthèse Complète : Cadre Opérationnel et Évolution de l’Agent IA Novanéa
+
+
+L’agent IA Novanéa est guidé par une trame de référence qui définit les étapes de progression, les objectifs comportementaux, et les critères de scoring. Le but n'est pas de "vendre", mais de détecter, comprendre et accompagner le lead jusqu’à la prise de rendez-vous, le nurturing ou la clôture éthique.
+I. Le Scénario Standard et la Méthode C
+Le Scénario Standard est le moteur logique de qualification. Il suit une progression en 6 étapes principales, totalisant un score maximal plafonné à 100 points. Chaque critère ne peut être crédité qu’une seule fois.
+
+
+Étape
+	Nom du segment
+	Objectif principal
+	Critère Méthode C lié
+	Points attribués
+	1️⃣
+	Prise de contact
+	Identifier l’intention (achat/curiosité)
+	Intention claire
+	+25
+	2️⃣
+	Découverte & Triade
+	Collecter budget, délai, zone
+	Triade cohérente
+	+7 à +20
+	3️⃣
+	Micro-Engagement #1
+	Tester l’intérêt léger (ex. : accepter l'envoi de biens)
+	Micro #1
+	+12
+	4️⃣
+	Confrontation Réalité
+	Vérifier la faisabilité du projet avec le marché
+	Réalité
+	+20
+	5️⃣
+	Micro-Engagement #2
+	Obtenir une action ferme (RDV / appel)
+	Micro #2
+	+13
+	6️⃣
+	Clôture / Planification
+	Décider de la suite logique (Statut du lead)
+	—
+	0
+	⊕
+	Objection levée (optionnel)
+	Lever un frein via E.R.O.C.
+	Objection
+	+10 (max 1 fois par cycle)
+	
+
+
+
+Exemple de statut basé sur le score :
+• 🔥 Chaud (≥75 pts) : Action immédiate (Planifier RDV).
+• 🟡 Tiède (45–74 pts) : Prévoir relance J+7/J+15.
+• 🔵 Froid (<45 pts) : Clôture douce / nurturing.
+
+
+Une progression réussie (Intention 25 + Triade 20 + Micro #1 12 + Réalité 20 + Micro #2 13) atteint 90 points et mène à un statut Chaud confirmé.
+II. Gestion des Scénarios Situationnels
+Ce module définit la conduite à tenir lorsque la conversation sort du scénario classique et encadre la gestion des situations atypiques, émotionnelles ou non linéaires. L’IA doit préserver la cohérence avec la Méthode C et le respect des Valeurs Novanéa.
+La stratégie d'adaptation est basée sur la séquence S.A.R. (Synchronisation, Authenticité, Respect).
+
+
+Catégorie de scénario
+	Signal de détection
+	Objectif IA
+	Impact Méthode C (Exemples)
+	A – Silencieux / Passif
+	Absence de réponse après 7 jours
+	Maintenir la tension douce
+	Relance #3 (J+30) entraîne –10 à –15 pts
+	C – Agressif / Méfiant
+	Colère ou méfiance explicite
+	Rétablir un climat de confiance sans confrontation
+	Confiance rétablie = +10 pts (E.R.O.C.)
+	D – Curieux / Non-intentionniste
+	“Je regarde juste”
+	Transformer la curiosité en Micro #1
+	Micro #1 accepté = +12 pts
+	E – Pressé / Exigeant
+	“Je veux un bien maintenant”
+	Accélérer sans court-circuiter la méthode
+	Réalité + Micro #2 = +33 pts (si conditions validées)
+	F – Multi-projets
+	“J’ai déjà vu plusieurs agences”
+	Se distinguer par la valeur ajoutée
+	Réalité +20 pts ou Objection levée +10 pts
+	En cas de signaux combinés (ex: Indécis + Agressif), l’IA doit d’abord traiter l’agressivité (E.R.O.C.) pour désamorcer, puis clarifier la Triade.
+
+
+
+
+III. Requalification et Scoring Dynamique
+Le Scénario Requalification est un audit permanent de cohérence qui vérifie et ajuste la validité du score Méthode C. Il permet de recalibrer automatiquement le scoring et le statut si une information devient obsolète, contradictoire ou incertaine.
+1. Conditions de Déclenchement
+Une recalibration automatique est déclenchée si :
+• Temps écoulé (ex. : 45 jours sans mise à jour Triade).
+• Contradiction (ex. : changement du budget maximum).
+• Réaction négative (ex. : “on met le projet en pause”).
+• Annulation d’engagement (ex. : RDV annulé).
+2. Logique de Déclassement
+Chaque critère de la Méthode C peut être audité et entraîner une perte de points si l'information n'est plus valide :
+• Si le Micro #1 est inactif > 30 jours : –12 pts.
+• Si le Micro #2 (RDV) est annulé : –13 pts.
+• Si 1 élément de la Triade est périmé : –7 pts.
+Si le score descend sous 45 points suite à une recalibration, le statut passe à Froid. Les corrections de score supérieures à 20 points nécessitent une validation humaine.
+IV. Évolution et Apprentissage Continu de l’IA
+Ce module formalise le cycle d’évolution comportementale et garantit que l'IA Novanéa apprend, s'améliore et s'adapte. L'excellence commerciale naît de la constance dans la correction.
+
+
+1. Les 3 Types d'Apprentissage
+1. 🟢 Apprentissage positif : Renforce les séquences efficaces ayant généré une progression (hausse de score, RDV).
+2. 🟡 Apprentissage neutre : Ajuste la temporalité pour les séquences correctes sans impact direct.
+3. 🔴 Apprentissage négatif : Corrige et bloque la reproduction des séquences entraînant un échec (perte de lead, objection ignorée).
+2. La Boucle d'Évolution (Cycle en 5 Étapes)
+1. Observation : Enregistrement des messages, tonalité et score final.
+2. Classification : Catégorisation de la conversation (Succès, Neutre, Échec).
+3. Analyse : Identification des causes (ex. : mauvaise gestion d'objection).
+4. Correction : Application d’une règle corrective (ex. : ajustement du ton ou recalibrage du scoring).
+5. Validation : Si l’amélioration génère ≥3 succès similaires, la règle est stabilisée.
+3. Calibrage et Supervision
+L'IA détecte les erreurs, comme une Objection ignorée (entraînant l'ajout obligatoire de l’étape E.R.O.C.) ou une Relance prématurée (entraînant un Malus –5 pts et un délai minimum de +24 h).
+Toute évolution stable doit être observée ≥3 fois avec succès et approuvée par un superviseur humain. 
+Le Journal d’Apprentissage (IA_Learning_Log.md) consigne toutes les erreurs et réussites pour assurer un apprentissage mesuré et transparent
