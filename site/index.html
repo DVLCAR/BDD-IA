@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ascensia - Agents IA pour automatiser la qualification de vos leads, vos prises de rendez-vous et vos reponses clients. Solutions sur-mesure pour agences immobilieres et entreprises high ticket.">
+  <meta name="keywords" content="Agent IA, automatisation, qualification leads, agence immobiliere, CRM, WhatsApp, intelligence artificielle">
+  <meta name="author" content="Ascensia">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ascensia - Agents IA pour votre entreprise">
+  <meta property="og:description" content="Automatisez la qualification de vos leads et vos prises de rendez-vous avec des Agents IA sur-mesure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ascensia.io">
+
+  <title>Ascensia - Agents IA pour automatiser votre entreprise</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Calendly -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo">Ascen<span>s</span>ia</a>
+
+        <nav class="header__nav">
+          <ul class="header__nav-list">
+            <li><a href="index.html" class="header__nav-link active">Accueil</a></li>
+            <li><a href="solutions.html" class="header__nav-link">Solutions</a></li>
+            <li><a href="immobilier.html" class="header__nav-link">Immobilier</a></li>
+            <li><a href="#cas-clients" class="header__nav-link">Cas clients</a></li>
+            <li><a href="contact.html" class="header__nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="#" onclick="openCalendly(event)" class="btn btn--primary header__cta">Diagnostic offert</a>
+
+        <button class="header__mobile-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu__close" aria-label="Fermer">&times;</button>
+    <ul class="mobile-menu__list">
+      <li><a href="index.html" class="mobile-menu__link">Accueil</a></li>
+      <li><a href="solutions.html" class="mobile-menu__link">Solutions</a></li>
+      <li><a href="immobilier.html" class="mobile-menu__link">Immobilier</a></li>
+      <li><a href="#cas-clients" class="mobile-menu__link">Cas clients</a></li>
+      <li><a href="contact.html" class="mobile-menu__link">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a href="#" onclick="openCalendly(event)" class="btn btn--primary">Diagnostic offert</a>
+    </div>
+  </div>
+
+  <!-- SECTION 1: HERO -->
+  <section class="hero">
+    <div class="hero__background" id="hero-animation"></div>
+    <div class="container">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Des <span>Agents IA</span> qui travaillent pour votre entreprise 24h/24.
+        </h1>
+        <p class="hero__subtitle">
+          Nous automatisons la qualification de vos leads, vos prises de rendez-vous et vos reponses clients, sans changer vos outils.
+        </p>
+        <div class="btn-group">
+          <a href="#" onclick="openCalendly(event)" class="btn btn--primary btn--large">
+            Reserver un diagnostic offert
+          </a>
+          <a href="#use-cases" class="btn btn--secondary btn--large">
+            Voir un exemple d'Agent IA
+          </a>
+        </div>
+        <p class="hero__reassurance">
+          Sans engagement - adapte a vos outils actuels (CRM, WhatsApp, email...)
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PREUVE SOCIALE -->
+  <section class="social-proof">
+    <div class="container">
+      <p class="social-proof__text">Deja utilise par des agences immobilieres et entreprises en croissance</p>
+      <div class="social-proof__stats">
+        <div class="stat-card fade-in">
+          <div class="stat-card__number">+35 %</div>
+          <div class="stat-card__label">de temps libere sur les taches repetitives</div>
+        </div>
+        <div class="stat-card fade-in">
+          <div class="stat-card__number"><2 min</div>
+          <div class="stat-card__label">Reponse moyenne aux leads</div>
+        </div>
+        <div class="stat-card fade-in">
+          <div class="stat-card__number">+10</div>
+          <div class="stat-card__label">Automatisations deployees (WhatsApp, SMS, CRM...)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: PROBLEMES / DOULEURS -->
+  <section class="problems section">
+    <div class="container">
+      <h2 class="section-title fade-in">On connait vos defis quotidiens</h2>
+      <p class="section-subtitle fade-in">
+        Ces situations vous parlent ? Vous n'etes pas seul.
+      </p>
+      <div class="problems__grid stagger">
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#9203;</div>
+          <p class="problem-card__text">Des leads qui ne sont jamais rappeles a temps, et des opportunites qui s'envolent.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#9993;</div>
+          <p class="problem-card__text">Des equipes debordees par les messages, mails et demandes repetitives.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#128200;</div>
+          <p class="problem-card__text">Des opportunites perdues faute de relance systematique.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#129504;</div>
+          <p class="problem-card__text">Une charge mentale enorme pour gerer la relation client au quotidien.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: CE QU'EST UN AGENT IA -->
+  <section class="what-is section section--light">
+    <div class="container">
+      <h2 class="section-title fade-in">Qu'est-ce qu'un Agent IA ?</h2>
+      <div class="what-is__intro fade-in">
+        <p>
+          Un Agent IA, c'est un assistant virtuel connecte a vos outils, qui parle comme un humain, pose les bonnes questions et declenche les bonnes actions (email, CRM, prises de rendez-vous...), automatiquement.
+        </p>
+      </div>
+      <div class="what-is__features stagger">
+        <div class="feature-card fade-in">
+          <div class="feature-card__icon">&#128269;</div>
+          <h3 class="feature-card__title">Qualification intelligente</h3>
+          <p class="feature-card__description">
+            Pose des questions pertinentes, filtre les leads et identifie les vrais prospects prets a acheter.
+          </p>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-card__icon">&#9889;</div>
+          <h3 class="feature-card__title">Actions automatiques</h3>
+          <p class="feature-card__description">
+            Envoie des emails, cree des fiches CRM, reserve des creneaux dans votre agenda. Tout seul.
+          </p>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-card__icon">&#127769;</div>
+          <h3 class="feature-card__title">Disponible 24h/24</h3>
+          <p class="feature-card__description">
+            Ne dort jamais, repond meme le dimanche. Vos prospects n'attendent plus.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: CAS D'USAGE -->
+  <section id="use-cases" class="use-cases section">
+    <div class="container">
+      <h2 class="section-title fade-in">Voyez ce que ca donne concretement</h2>
+      <p class="section-subtitle fade-in">
+        Decouvrez comment un Agent IA peut transformer votre activite au quotidien.
+      </p>
+
+      <div class="use-cases__tabs fade-in">
+        <button class="use-cases__tab active" data-tab="immobilier">Immobilier</button>
+        <button class="use-cases__tab" data-tab="produit">Produit High Ticket</button>
+        <button class="use-cases__tab" data-tab="service">Service Client</button>
+      </div>
+
+      <!-- Immobilier -->
+      <div id="immobilier" class="use-cases__content active">
+        <div class="use-case-card fade-in">
+          <div class="use-case-card__content">
+            <h3>Agence immobiliere</h3>
+            <p>
+              Quand un prospect remplit un formulaire sur SeLoger ou vous appelle, l'Agent IA prend le relais immediatement.
+            </p>
+            <div class="use-case-card__steps">
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">1</span>
+                <span class="use-case-card__step-text">L'Agent IA engage la conversation et pose les bonnes questions (budget, type de bien, ville, delai)</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">2</span>
+                <span class="use-case-card__step-text">Il qualifie le prospect et ecarte les curieux</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">3</span>
+                <span class="use-case-card__step-text">Il propose directement un creneau de visite dans votre agenda</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">4</span>
+                <span class="use-case-card__step-text">Il cree automatiquement la fiche dans votre CRM</span>
+              </div>
+            </div>
+          </div>
+          <div class="use-case-card__mockup">
+            <div class="mockup-chat">
+              <div class="mockup-chat__header">
+                <div class="mockup-chat__avatar">IA</div>
+                <div class="mockup-chat__name">Agent Ascensia</div>
+              </div>
+              <div class="mockup-chat__messages">
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Bonjour ! Je suis l'assistant de l'agence ImmoPlus. Vous cherchez un bien a acheter ou a louer ?
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--user">
+                  Bonjour, je cherche a acheter un appartement
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Parfait ! Dans quelle ville recherchez-vous ? Et quel est votre budget approximatif ?
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--user">
+                  Lyon, budget autour de 350k
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Tres bien ! Nous avons plusieurs biens qui correspondent. Souhaitez-vous planifier une visite ? J'ai des disponibilites jeudi ou vendredi.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produit High Ticket -->
+      <div id="produit" class="use-cases__content">
+        <div class="use-case-card fade-in">
+          <div class="use-case-card__content">
+            <h3>Panneaux solaires / Auto / High Ticket</h3>
+            <p>
+              L'Agent IA filtre les curieux des vrais projets et prepare le terrain pour vos commerciaux.
+            </p>
+            <div class="use-case-card__steps">
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">1</span>
+                <span class="use-case-card__step-text">L'Agent engage le lead et verifie son interet reel</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">2</span>
+                <span class="use-case-card__step-text">Il recupere les infos cles (surface, consommation, budget, situation)</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">3</span>
+                <span class="use-case-card__step-text">Il score le lead et l'ajoute au CRM avec toutes les donnees</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">4</span>
+                <span class="use-case-card__step-text">Votre commercial recoit un lead chaud, qualifie et informe</span>
+              </div>
+            </div>
+          </div>
+          <div class="use-case-card__mockup">
+            <div class="mockup-chat">
+              <div class="mockup-chat__header">
+                <div class="mockup-chat__avatar">IA</div>
+                <div class="mockup-chat__name">Agent Ascensia</div>
+              </div>
+              <div class="mockup-chat__messages">
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Bonjour ! Vous etes interesse par une installation solaire. Etes-vous proprietaire de votre logement ?
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--user">
+                  Oui, maison individuelle
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Parfait ! Quelle est la surface approximative de votre toiture ? Et connaissez-vous votre consommation annuelle ?
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--user">
+                  Environ 80m2, on consomme a peu pres 8000kWh/an
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Excellent potentiel ! Je peux vous mettre en relation avec un conseiller pour une etude personnalisee. Quel creneau vous conviendrait ?
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service Client -->
+      <div id="service" class="use-cases__content">
+        <div class="use-case-card fade-in">
+          <div class="use-case-card__content">
+            <h3>Service client automatise</h3>
+            <p>
+              L'Agent IA repond aux questions frequentes et escalade uniquement les demandes complexes a votre equipe.
+            </p>
+            <div class="use-case-card__steps">
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">1</span>
+                <span class="use-case-card__step-text">L'Agent accueille le client et identifie sa demande</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">2</span>
+                <span class="use-case-card__step-text">Il repond instantanement aux questions frequentes (horaires, suivi, dossiers...)</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">3</span>
+                <span class="use-case-card__step-text">Pour les demandes complexes, il collecte les infos et cree un ticket</span>
+              </div>
+              <div class="use-case-card__step">
+                <span class="use-case-card__step-number">4</span>
+                <span class="use-case-card__step-text">Votre equipe traite uniquement les cas qui necessitent une intervention humaine</span>
+              </div>
+            </div>
+          </div>
+          <div class="use-case-card__mockup">
+            <div class="mockup-chat">
+              <div class="mockup-chat__header">
+                <div class="mockup-chat__avatar">IA</div>
+                <div class="mockup-chat__name">Agent Ascensia</div>
+              </div>
+              <div class="mockup-chat__messages">
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Bonjour ! Comment puis-je vous aider aujourd'hui ?
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--user">
+                  Je voudrais savoir ou en est ma commande
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Bien sur ! Pouvez-vous me communiquer votre numero de commande ?
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--user">
+                  CMD-2024-78542
+                </div>
+                <div class="mockup-chat__message mockup-chat__message--bot">
+                  Votre commande est en cours de livraison. Elle devrait arriver demain entre 14h et 18h. Souhaitez-vous modifier l'adresse de livraison ?
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: METHODE UNIQUE -->
+  <section class="method section section--light">
+    <div class="container">
+      <h2 class="section-title fade-in">Notre approche unique</h2>
+      <p class="section-subtitle fade-in">
+        Ce qui nous differencie des autres "agences IA".
+      </p>
+      <div class="method__grid stagger">
+        <div class="method-card fade-in">
+          <span class="method-card__badge">Last100 Method</span>
+          <h3 class="method-card__title">Exemplification</h3>
+          <p class="method-card__description">
+            L'Agent IA apprend de vos 100 dernieres conversations clients, pas d'un modele generique. Il parle comme vous, comprend votre metier.
+          </p>
+        </div>
+        <div class="method-card fade-in">
+          <span class="method-card__badge">EvolvIA</span>
+          <h3 class="method-card__title">Amelioration continue</h3>
+          <p class="method-card__description">
+            L'Agent IA s'ameliore en continu en fonction des vraies reponses clients et des performances de conversion.
+          </p>
+        </div>
+        <div class="method-card fade-in">
+          <span class="method-card__badge">No-Friction Setup</span>
+          <h3 class="method-card__title">Integration douce</h3>
+          <p class="method-card__description">
+            On ne remplace pas vos outils, on les connecte : CRM, WhatsApp, email, formulaires, calendrier...
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: PROCESS -->
+  <section class="process section">
+    <div class="container">
+      <h2 class="section-title fade-in">Comment ca se passe ?</h2>
+      <p class="section-subtitle fade-in">
+        Un processus simple et rapide pour deployer votre Agent IA.
+      </p>
+      <div class="process__timeline">
+        <div class="process-step fade-in">
+          <div class="process-step__number">1</div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Diagnostic & Audit</h3>
+            <p class="process-step__description">
+              30-45 minutes pour comprendre vos processus actuels, vos outils et identifier les opportunites d'automatisation.
+            </p>
+          </div>
+        </div>
+        <div class="process-step fade-in">
+          <div class="process-step__number">2</div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Conception de l'Agent IA</h3>
+            <p class="process-step__description">
+              On definit ensemble les scenarios, le ton de voix et les integrations avec vos outils existants.
+            </p>
+          </div>
+        </div>
+        <div class="process-step fade-in">
+          <div class="process-step__number">3</div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Phase pilote</h3>
+            <p class="process-step__description">
+              Test en conditions reelles sur un perimetre limite pour valider les performances et ajuster.
+            </p>
+          </div>
+        </div>
+        <div class="process-step fade-in">
+          <div class="process-step__number">4</div>
+          <div class="process-step__content">
+            <h3 class="process-step__title">Optimisation & Suivi</h3>
+            <p class="process-step__description">
+              Deploiement complet avec suivi des performances et optimisations continues.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: CAS CLIENT -->
+  <section id="cas-clients" class="case-study section section--light">
+    <div class="container">
+      <h2 class="section-title fade-in">Un exemple concret</h2>
+      <div class="case-study__card fade-in">
+        <div class="case-study__header">
+          <span class="case-study__tag">Immobilier</span>
+          <span class="case-study__tag">Qualification leads</span>
+          <span class="case-study__tag">WhatsApp</span>
+        </div>
+        <h3 class="case-study__title">Agence immobiliere independante - 7 collaborateurs</h3>
+        <div class="case-study__grid">
+          <div class="case-study__block">
+            <h4>Contexte</h4>
+            <p>
+              Agence recevant 50+ demandes par semaine via portails et site web. Equipe commerciale debordee, temps de reponse moyen de 4h.
+            </p>
+          </div>
+          <div class="case-study__block">
+            <h4>Probleme</h4>
+            <p>
+              30% des leads perdus faute de reponse rapide. Collaborateurs passes plus de temps a trier qu'a vendre.
+            </p>
+          </div>
+          <div class="case-study__block">
+            <h4>Solution deployee</h4>
+            <p>
+              Agent IA connecte aux formulaires et WhatsApp. Qualification automatique, prise de RDV, creation fiches CRM.
+            </p>
+          </div>
+        </div>
+        <div class="case-study__results">
+          <div class="case-study__result">
+            <div class="case-study__result-number">8h</div>
+            <div class="case-study__result-label">gagnees / semaine</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number"><2min</div>
+            <div class="case-study__result-label">temps de reponse</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">+25%</div>
+            <div class="case-study__result-label">de RDV qualifies</div>
+          </div>
+          <div class="case-study__result">
+            <div class="case-study__result-number">0</div>
+            <div class="case-study__result-label">outil a changer</div>
+          </div>
+        </div>
+        <div class="case-study__quote">
+          <p>"On ne s'attendait pas a un tel impact. L'Agent IA nous a permis de nous concentrer sur ce qu'on fait de mieux : accompagner nos clients."</p>
+          <cite>- Directeur d'agence (exemple inspire d'un cas reel)</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: FAQ -->
+  <section class="faq section">
+    <div class="container">
+      <h2 class="section-title fade-in">Questions frequentes</h2>
+      <div class="faq__list fade-in">
+        <div class="faq__item">
+          <button class="faq__question">
+            Est-ce que mes donnees sont securisees ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Absolument. Vos donnees restent sur vos serveurs ou ceux de vos outils (CRM, etc.). L'Agent IA ne stocke aucune donnee personnelle. Nous respectons strictement le RGPD et pouvons signer un DPA si necessaire.
+            </p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question">
+            Combien de temps pour mettre en place un Agent IA ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Comptez 2 a 4 semaines entre le diagnostic initial et le deploiement en production. La phase pilote permet de valider rapidement les performances avant un deploiement complet.
+            </p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question">
+            Dois-je changer de CRM ou d'outils ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Non, c'est tout l'interet de notre approche "No-Friction". L'Agent IA se connecte a vos outils existants : CRM (Salesforce, HubSpot, Pipedrive...), messageries (WhatsApp, email), calendriers, etc.
+            </p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question">
+            Et si l'IA dit une betise ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              L'Agent IA est configure avec des garde-fous stricts. Il suit un script valide par vous, ne peut pas inventer d'informations sur vos produits/services, et escalade automatiquement les situations qu'il ne sait pas gerer. De plus, notre systeme EvolvIA permet d'ameliorer en continu ses reponses.
+            </p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question">
+            Quel est le cout d'un Agent IA ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Le cout depend de la complexite des scenarios et du volume de conversations. Nous proposons un diagnostic gratuit pour evaluer vos besoins et vous fournir un devis precis. Dans tous les cas, le ROI est generalement atteint en quelques semaines.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: CTA FINAL -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-section__content fade-in">
+        <h2 class="cta-section__title">Pret a voir ce qu'une IA peut faire pour votre entreprise ?</h2>
+        <p class="cta-section__subtitle">
+          Reservez un diagnostic offert de 20 minutes. On analyse vos process, vos outils actuels et on vous montre ce qui peut etre automatise sans risque.
+        </p>
+        <a href="#" onclick="openCalendly(event)" class="btn btn--primary btn--large">
+          Reserver un diagnostic offert
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Ascen<span>s</span>ia</div>
+          <p class="footer__description">
+            Agents IA sur-mesure pour automatiser vos processus commerciaux et relation client.
+          </p>
+        </div>
+        <div class="footer__column">
+          <h4>Solutions</h4>
+          <div class="footer__links">
+            <a href="solutions.html" class="footer__link">Agents IA commerciaux</a>
+            <a href="solutions.html" class="footer__link">Agents IA relation client</a>
+            <a href="solutions.html" class="footer__link">Agents IA internes</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4>Secteurs</h4>
+          <div class="footer__links">
+            <a href="immobilier.html" class="footer__link">Immobilier</a>
+            <a href="#" class="footer__link">High Ticket (bientot)</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4>Contact</h4>
+          <div class="footer__links">
+            <a href="contact.html" class="footer__link">Nous contacter</a>
+            <a href="#" onclick="openCalendly(event)" class="footer__link">Prendre RDV</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">2024 Ascensia. Tous droits reserves.</p>
+        <div class="footer__legal">
+          <a href="mentions-legales.html">Mentions legales</a>
+          <a href="mentions-legales.html#confidentialite">Politique de confidentialite</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/hero-animation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

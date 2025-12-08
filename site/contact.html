@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez Ascensia pour un diagnostic gratuit. Decouvrez comment un Agent IA peut automatiser vos processus commerciaux.">
+  <meta name="keywords" content="Contact Ascensia, diagnostic IA gratuit, rendez-vous Agent IA">
+  <title>Contact - Ascensia | Agents IA</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Calendly -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo">Ascen<span>s</span>ia</a>
+
+        <nav class="header__nav">
+          <ul class="header__nav-list">
+            <li><a href="index.html" class="header__nav-link">Accueil</a></li>
+            <li><a href="solutions.html" class="header__nav-link">Solutions</a></li>
+            <li><a href="immobilier.html" class="header__nav-link">Immobilier</a></li>
+            <li><a href="index.html#cas-clients" class="header__nav-link">Cas clients</a></li>
+            <li><a href="contact.html" class="header__nav-link active">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="#" onclick="openCalendly(event)" class="btn btn--primary header__cta">Diagnostic offert</a>
+
+        <button class="header__mobile-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu__close" aria-label="Fermer">&times;</button>
+    <ul class="mobile-menu__list">
+      <li><a href="index.html" class="mobile-menu__link">Accueil</a></li>
+      <li><a href="solutions.html" class="mobile-menu__link">Solutions</a></li>
+      <li><a href="immobilier.html" class="mobile-menu__link">Immobilier</a></li>
+      <li><a href="index.html#cas-clients" class="mobile-menu__link">Cas clients</a></li>
+      <li><a href="contact.html" class="mobile-menu__link">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a href="#" onclick="openCalendly(event)" class="btn btn--primary">Diagnostic offert</a>
+    </div>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="page-hero__title fade-in">Parlons de votre <span class="text-orange">projet</span></h1>
+      <p class="page-hero__subtitle fade-in">
+        Une question ? Un projet d'automatisation ? Contactez-nous ou reservez directement un diagnostic gratuit.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section--light">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info fade-in">
+          <h2 class="contact-info__title">Discutons ensemble</h2>
+          <p class="contact-info__text">
+            Le moyen le plus rapide de demarrer ? Reservez un diagnostic gratuit de 20 minutes. On analyse vos besoins et on vous montre ce qui peut etre automatise.
+          </p>
+
+          <a href="#" onclick="openCalendly(event)" class="btn btn--primary" style="width: 100%; margin-bottom: var(--spacing-2xl);">
+            Reserver un diagnostic offert
+          </a>
+
+          <div class="contact-info__item">
+            <div class="contact-info__icon">&#128233;</div>
+            <div>
+              <div class="contact-info__label">Email</div>
+              <div class="contact-info__value">contact@ascensia.io</div>
+            </div>
+          </div>
+
+          <div class="contact-info__item">
+            <div class="contact-info__icon">&#128205;</div>
+            <div>
+              <div class="contact-info__label">Localisation</div>
+              <div class="contact-info__value">France (travail a distance)</div>
+            </div>
+          </div>
+
+          <div class="contact-info__item">
+            <div class="contact-info__icon">&#9203;</div>
+            <div>
+              <div class="contact-info__label">Reponse sous</div>
+              <div class="contact-info__value">24h maximum</div>
+            </div>
+          </div>
+
+          <div style="margin-top: var(--spacing-2xl); padding-top: var(--spacing-xl); border-top: 1px solid rgba(255,255,255,0.1);">
+            <h3 style="font-size: var(--font-size-lg); margin-bottom: var(--spacing-md);">Ce qu'on abordera :</h3>
+            <ul style="font-size: var(--font-size-sm); color: var(--color-text-muted);">
+              <li style="margin-bottom: var(--spacing-sm); padding-left: var(--spacing-md); position: relative;">
+                <span style="position: absolute; left: 0; color: var(--color-blue);">&#10003;</span>
+                Vos processus actuels et points de friction
+              </li>
+              <li style="margin-bottom: var(--spacing-sm); padding-left: var(--spacing-md); position: relative;">
+                <span style="position: absolute; left: 0; color: var(--color-blue);">&#10003;</span>
+                Les automatisations possibles
+              </li>
+              <li style="margin-bottom: var(--spacing-sm); padding-left: var(--spacing-md); position: relative;">
+                <span style="position: absolute; left: 0; color: var(--color-blue);">&#10003;</span>
+                Une estimation du ROI attendu
+              </li>
+              <li style="margin-bottom: var(--spacing-sm); padding-left: var(--spacing-md); position: relative;">
+                <span style="position: absolute; left: 0; color: var(--color-blue);">&#10003;</span>
+                Les prochaines etapes si ca vous interesse
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form fade-in">
+          <h2 style="font-size: var(--font-size-2xl); margin-bottom: var(--spacing-xl);">Envoyez-nous un message</h2>
+          <form id="contact-form" action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Nom complet *</label>
+              <input type="text" id="name" name="name" placeholder="Jean Dupont" required>
+            </div>
+
+            <div class="form-group">
+              <label for="company">Entreprise *</label>
+              <input type="text" id="company" name="company" placeholder="Nom de votre entreprise" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email professionnel *</label>
+              <input type="email" id="email" name="email" placeholder="jean@entreprise.fr" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Telephone</label>
+              <input type="tel" id="phone" name="phone" placeholder="06 12 34 56 78">
+            </div>
+
+            <div class="form-group">
+              <label for="sector">Secteur d'activite *</label>
+              <select id="sector" name="sector" required>
+                <option value="">Selectionnez votre secteur</option>
+                <option value="immobilier">Immobilier</option>
+                <option value="energie">Energie / Solaire</option>
+                <option value="automobile">Automobile</option>
+                <option value="finance">Finance / Assurance</option>
+                <option value="services">Services B2B</option>
+                <option value="ecommerce">E-commerce</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="team-size">Taille de l'equipe</label>
+              <select id="team-size" name="team-size">
+                <option value="">Selectionnez</option>
+                <option value="1-5">1-5 personnes</option>
+                <option value="6-15">6-15 personnes</option>
+                <option value="16-50">16-50 personnes</option>
+                <option value="50+">50+ personnes</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Votre message *</label>
+              <textarea id="message" name="message" placeholder="Decrivez brievement votre besoin ou votre question..." required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label style="display: flex; align-items: flex-start; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" name="consent" required style="margin-top: 4px; width: auto;">
+                <span style="font-size: var(--font-size-sm); color: var(--color-text-muted);">
+                  J'accepte que mes donnees soient traitees pour repondre a ma demande.
+                  <a href="mentions-legales.html#confidentialite" style="color: var(--color-blue);">Politique de confidentialite</a>
+                </span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width: 100%;">
+              Envoyer ma demande
+            </button>
+
+            <p style="font-size: var(--font-size-sm); color: var(--color-text-muted); text-align: center; margin-top: var(--spacing-md);">
+              Reponse garantie sous 24h ouvrables
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Contact -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Questions frequentes</h2>
+      <div class="faq__list fade-in">
+        <div class="faq__item">
+          <button class="faq__question">
+            Combien coute un diagnostic ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Le diagnostic est entierement gratuit et sans engagement. C'est un echange de 20-30 minutes pour comprendre vos besoins et voir si on peut vous aider.
+            </p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question">
+            Je ne suis pas sur d'avoir besoin d'un Agent IA, puis-je quand meme vous contacter ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Absolument ! Le diagnostic sert justement a evaluer si l'IA peut vous apporter de la valeur. On vous donnera un avis honnete, meme si la conclusion est que ce n'est pas adapte a votre situation.
+            </p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__question">
+            Quel est le delai pour avoir une reponse ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>
+              Nous repondons a tous les messages sous 24h maximum (jours ouvrables). Pour un RDV, vous pouvez reserver directement via Calendly et choisir le creneau qui vous arrange.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Ascen<span>s</span>ia</div>
+          <p class="footer__description">
+            Agents IA sur-mesure pour automatiser vos processus commerciaux et relation client.
+          </p>
+        </div>
+        <div class="footer__column">
+          <h4>Solutions</h4>
+          <div class="footer__links">
+            <a href="solutions.html" class="footer__link">Agents IA commerciaux</a>
+            <a href="solutions.html" class="footer__link">Agents IA relation client</a>
+            <a href="solutions.html" class="footer__link">Agents IA internes</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4>Secteurs</h4>
+          <div class="footer__links">
+            <a href="immobilier.html" class="footer__link">Immobilier</a>
+            <a href="#" class="footer__link">High Ticket (bientot)</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4>Contact</h4>
+          <div class="footer__links">
+            <a href="contact.html" class="footer__link">Nous contacter</a>
+            <a href="#" onclick="openCalendly(event)" class="footer__link">Prendre RDV</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">2024 Ascensia. Tous droits reserves.</p>
+        <div class="footer__legal">
+          <a href="mentions-legales.html">Mentions legales</a>
+          <a href="mentions-legales.html#confidentialite">Politique de confidentialite</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize contact form
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.getElementById('contact-form');
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+
+          // Get form data
+          const formData = new FormData(form);
+          const data = Object.fromEntries(formData);
+
+          // Validation
+          if (!data.name || !data.email || !data.company || !data.sector || !data.message) {
+            alert('Veuillez remplir tous les champs obligatoires.');
+            return;
+          }
+
+          // Email validation
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(data.email)) {
+            alert('Veuillez entrer une adresse email valide.');
+            return;
+          }
+
+          // Show success message
+          alert('Merci pour votre message ! Nous vous recontacterons dans les 24h.');
+          form.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

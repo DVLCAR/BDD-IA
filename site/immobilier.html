@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agents IA specialises pour agences immobilieres. Qualifiez vos leads SeLoger, Leboncoin automatiquement. Prise de RDV visite instantanee.">
+  <meta name="keywords" content="Agent IA immobilier, automatisation agence immobiliere, qualification leads SeLoger, prise RDV visite">
+  <title>Agents IA pour Agences Immobilieres | Ascensia</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Calendly -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+  <style>
+    .immo-hero {
+      padding: calc(80px + var(--spacing-4xl)) 0 var(--spacing-4xl);
+      background: linear-gradient(135deg, rgba(252, 68, 15, 0.1) 0%, var(--color-black) 50%);
+    }
+
+    .immo-hero__content {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--spacing-2xl);
+      align-items: center;
+    }
+
+    .immo-hero__text h1 {
+      font-size: var(--font-size-4xl);
+      margin-bottom: var(--spacing-lg);
+    }
+
+    .immo-hero__text h1 span {
+      color: var(--color-orange);
+    }
+
+    .immo-hero__text p {
+      font-size: var(--font-size-lg);
+      color: var(--color-text-muted);
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .immo-stats {
+      display: flex;
+      gap: var(--spacing-xl);
+      flex-wrap: wrap;
+      margin-top: var(--spacing-xl);
+    }
+
+    .immo-stat {
+      text-align: left;
+    }
+
+    .immo-stat__number {
+      font-size: var(--font-size-3xl);
+      font-weight: var(--font-weight-bold);
+      color: var(--color-orange);
+    }
+
+    .immo-stat__label {
+      font-size: var(--font-size-sm);
+      color: var(--color-text-muted);
+    }
+
+    .scenario-section {
+      background-color: var(--color-black);
+      padding: var(--spacing-4xl) 0;
+    }
+
+    .scenario-card {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--border-radius-xl);
+      padding: var(--spacing-2xl);
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .scenario-card__header {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-lg);
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .scenario-card__icon {
+      width: 64px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--color-orange), var(--color-blue));
+      border-radius: var(--border-radius-lg);
+      font-size: var(--font-size-3xl);
+    }
+
+    .scenario-card__title {
+      font-size: var(--font-size-2xl);
+      margin-bottom: var(--spacing-xs);
+    }
+
+    .scenario-card__subtitle {
+      font-size: var(--font-size-sm);
+      color: var(--color-text-muted);
+    }
+
+    .scenario-flow {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--spacing-lg);
+    }
+
+    .scenario-flow__step {
+      display: flex;
+      gap: var(--spacing-lg);
+      padding: var(--spacing-lg);
+      background-color: rgba(0, 0, 0, 0.3);
+      border-radius: var(--border-radius-md);
+      border-left: 3px solid var(--color-orange);
+    }
+
+    .scenario-flow__number {
+      flex-shrink: 0;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-orange);
+      border-radius: 50%;
+      font-size: var(--font-size-sm);
+      font-weight: var(--font-weight-bold);
+    }
+
+    .scenario-flow__content h4 {
+      font-size: var(--font-size-base);
+      margin-bottom: var(--spacing-xs);
+    }
+
+    .scenario-flow__content p {
+      font-size: var(--font-size-sm);
+      color: var(--color-text-muted);
+      margin-bottom: 0;
+    }
+
+    .portals-section {
+      background-color: var(--color-gray-900);
+    }
+
+    .portals-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--spacing-lg);
+    }
+
+    .portal-card {
+      padding: var(--spacing-xl);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--border-radius-lg);
+      text-align: center;
+      transition: all var(--transition-normal);
+    }
+
+    .portal-card:hover {
+      border-color: var(--color-blue);
+      transform: translateY(-4px);
+    }
+
+    .portal-card__name {
+      font-size: var(--font-size-lg);
+      font-weight: var(--font-weight-semibold);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    .portal-card__status {
+      font-size: var(--font-size-sm);
+      color: var(--color-blue);
+    }
+
+    .testimonial-immo {
+      background-color: var(--color-black);
+    }
+
+    .testimonial-card {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: var(--spacing-2xl);
+      background: linear-gradient(135deg, rgba(0, 117, 242, 0.1) 0%, rgba(0, 117, 242, 0.02) 100%);
+      border: 1px solid rgba(0, 117, 242, 0.2);
+      border-radius: var(--border-radius-xl);
+      text-align: center;
+    }
+
+    .testimonial-card__quote {
+      font-size: var(--font-size-xl);
+      font-style: italic;
+      line-height: var(--line-height-relaxed);
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .testimonial-card__author {
+      font-size: var(--font-size-base);
+      font-weight: var(--font-weight-semibold);
+    }
+
+    .testimonial-card__role {
+      font-size: var(--font-size-sm);
+      color: var(--color-text-muted);
+    }
+
+    @media (min-width: 768px) {
+      .immo-hero__text h1 {
+        font-size: var(--font-size-5xl);
+      }
+
+      .scenario-flow {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .portals-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .immo-hero__content {
+        grid-template-columns: 1.2fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo">Ascen<span>s</span>ia</a>
+
+        <nav class="header__nav">
+          <ul class="header__nav-list">
+            <li><a href="index.html" class="header__nav-link">Accueil</a></li>
+            <li><a href="solutions.html" class="header__nav-link">Solutions</a></li>
+            <li><a href="immobilier.html" class="header__nav-link active">Immobilier</a></li>
+            <li><a href="index.html#cas-clients" class="header__nav-link">Cas clients</a></li>
+            <li><a href="contact.html" class="header__nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="#" onclick="openCalendly(event)" class="btn btn--primary header__cta">Diagnostic offert</a>
+
+        <button class="header__mobile-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-menu__close" aria-label="Fermer">&times;</button>
+    <ul class="mobile-menu__list">
+      <li><a href="index.html" class="mobile-menu__link">Accueil</a></li>
+      <li><a href="solutions.html" class="mobile-menu__link">Solutions</a></li>
+      <li><a href="immobilier.html" class="mobile-menu__link">Immobilier</a></li>
+      <li><a href="index.html#cas-clients" class="mobile-menu__link">Cas clients</a></li>
+      <li><a href="contact.html" class="mobile-menu__link">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__cta">
+      <a href="#" onclick="openCalendly(event)" class="btn btn--primary">Diagnostic offert</a>
+    </div>
+  </div>
+
+  <!-- Hero Immobilier -->
+  <section class="immo-hero">
+    <div class="container">
+      <div class="immo-hero__content">
+        <div class="immo-hero__text fade-in">
+          <h1>L'Agent IA qui <span>qualifie vos leads</span> pendant que vous vendez</h1>
+          <p>
+            Fini les leads perdus, les rappels oublies et les heures passees a trier les demandes. Notre Agent IA traite chaque demande en temps reel, qualifie les prospects et programme les visites.
+          </p>
+          <div class="btn-group">
+            <a href="#" onclick="openCalendly(event)" class="btn btn--primary btn--large">
+              Decouvrir pour mon agence
+            </a>
+            <a href="#scenarios" class="btn btn--secondary btn--large">
+              Voir les scenarios
+            </a>
+          </div>
+          <div class="immo-stats">
+            <div class="immo-stat">
+              <div class="immo-stat__number">< 2 min</div>
+              <div class="immo-stat__label">Temps de reponse moyen</div>
+            </div>
+            <div class="immo-stat">
+              <div class="immo-stat__number">+35%</div>
+              <div class="immo-stat__label">Taux de qualification</div>
+            </div>
+            <div class="immo-stat">
+              <div class="immo-stat__number">24/7</div>
+              <div class="immo-stat__label">Disponibilite</div>
+            </div>
+          </div>
+        </div>
+        <div class="immo-hero__visual fade-in">
+          <div class="mockup-chat" style="max-width: 100%;">
+            <div class="mockup-chat__header">
+              <div class="mockup-chat__avatar">IA</div>
+              <div class="mockup-chat__name">Agent ImmoPlus</div>
+            </div>
+            <div class="mockup-chat__messages">
+              <div class="mockup-chat__message mockup-chat__message--bot">
+                Bonjour ! J'ai bien recu votre demande pour l'appartement T3 rue Victor Hugo. Vous cherchez a acheter ou a louer ?
+              </div>
+              <div class="mockup-chat__message mockup-chat__message--user">
+                Acheter, c'est pour une residence principale
+              </div>
+              <div class="mockup-chat__message mockup-chat__message--bot">
+                Parfait ! Quel est votre budget approximatif ? Et avez-vous deja un financement ou un accord de principe ?
+              </div>
+              <div class="mockup-chat__message mockup-chat__message--user">
+                Budget 280k, j'ai un accord de principe de ma banque
+              </div>
+              <div class="mockup-chat__message mockup-chat__message--bot">
+                Excellent ! Ce bien correspond a votre budget. Je peux vous proposer une visite cette semaine. Preferez-vous plutot mardi 14h ou jeudi 10h ?
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problemes specifiques immobilier -->
+  <section class="section section--light">
+    <div class="container">
+      <h2 class="section-title fade-in">Les defis quotidiens des agences immobilieres</h2>
+      <p class="section-subtitle fade-in">
+        On connait vos problematiques. On les a resolues.
+      </p>
+      <div class="problems__grid stagger">
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#9203;</div>
+          <p class="problem-card__text"><strong>Leads non rappeles</strong><br>50% des demandes SeLoger/Leboncoin ne sont jamais traitees dans l'heure. Les prospects passent a la concurrence.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#128202;</div>
+          <p class="problem-card__text"><strong>Temps perdu en tri</strong><br>Vos negociateurs passent des heures a qualifier des curieux au lieu de vendre et accompagner les vrais acheteurs.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#128197;</div>
+          <p class="problem-card__text"><strong>Visites non optimisees</strong><br>Des creneaux mal remplis, des no-shows, et pas de relance systematique avant chaque visite.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <div class="problem-card__icon">&#128221;</div>
+          <p class="problem-card__text"><strong>CRM non a jour</strong><br>Les fiches clients incomplets, des informations qui se perdent entre les canaux (mail, telephone, portails).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scenarios -->
+  <section id="scenarios" class="scenario-section">
+    <div class="container">
+      <h2 class="section-title fade-in">Comment ca marche concretement ?</h2>
+      <p class="section-subtitle fade-in">
+        Decouvrez les scenarios automatises par l'Agent IA.
+      </p>
+
+      <!-- Scenario 1 -->
+      <div class="scenario-card fade-in">
+        <div class="scenario-card__header">
+          <div class="scenario-card__icon">&#128233;</div>
+          <div>
+            <h3 class="scenario-card__title">Demande entrante (portails, site)</h3>
+            <p class="scenario-card__subtitle">Quand un prospect soumet une demande</p>
+          </div>
+        </div>
+        <div class="scenario-flow stagger">
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">1</div>
+            <div class="scenario-flow__content">
+              <h4>Reponse instantanee</h4>
+              <p>L'Agent IA contacte le prospect en moins de 2 minutes via le canal de son choix (SMS, WhatsApp, email).</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">2</div>
+            <div class="scenario-flow__content">
+              <h4>Qualification approfondie</h4>
+              <p>Questions sur le projet : achat/location, budget, financement, delai, criteres recherches.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">3</div>
+            <div class="scenario-flow__content">
+              <h4>Proposition de visite</h4>
+              <p>L'Agent propose des creneaux disponibles et reserve directement dans l'agenda du negociateur.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">4</div>
+            <div class="scenario-flow__content">
+              <h4>Fiche CRM complete</h4>
+              <p>Toutes les informations sont enregistrees automatiquement. Le negociateur a tout le contexte.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scenario 2 -->
+      <div class="scenario-card fade-in">
+        <div class="scenario-card__header">
+          <div class="scenario-card__icon">&#128197;</div>
+          <div>
+            <h3 class="scenario-card__title">Avant une visite</h3>
+            <p class="scenario-card__subtitle">J-1 et H-2 avant le rendez-vous</p>
+          </div>
+        </div>
+        <div class="scenario-flow stagger">
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">1</div>
+            <div class="scenario-flow__content">
+              <h4>Rappel J-1</h4>
+              <p>L'Agent envoie un message de confirmation avec l'adresse et les details du bien.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">2</div>
+            <div class="scenario-flow__content">
+              <h4>Rappel H-2</h4>
+              <p>Nouveau rappel avec demande de confirmation. Possibilite de reprogrammer si besoin.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">3</div>
+            <div class="scenario-flow__content">
+              <h4>Gestion des annulations</h4>
+              <p>En cas d'annulation, l'Agent propose immediatement de nouveaux creneaux.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">4</div>
+            <div class="scenario-flow__content">
+              <h4>Alerte negociateur</h4>
+              <p>Le negociateur est notifie de tout changement et connait l'historique des echanges.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scenario 3 -->
+      <div class="scenario-card fade-in">
+        <div class="scenario-card__header">
+          <div class="scenario-card__icon">&#128172;</div>
+          <div>
+            <h3 class="scenario-card__title">Apres une visite</h3>
+            <p class="scenario-card__subtitle">Suivi et relance automatique</p>
+          </div>
+        </div>
+        <div class="scenario-flow stagger">
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">1</div>
+            <div class="scenario-flow__content">
+              <h4>Feedback visite</h4>
+              <p>L'Agent contacte le prospect pour recueillir ses impressions et son niveau d'interet.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">2</div>
+            <div class="scenario-flow__content">
+              <h4>Propositions alternatives</h4>
+              <p>Si le bien ne convient pas, l'Agent propose d'autres biens correspondant aux criteres.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">3</div>
+            <div class="scenario-flow__content">
+              <h4>Relance intelligente</h4>
+              <p>Relances programmees selon le niveau d'interet et le timing du projet.</p>
+            </div>
+          </div>
+          <div class="scenario-flow__step fade-in">
+            <div class="scenario-flow__number">4</div>
+            <div class="scenario-flow__content">
+              <h4>Mise a jour CRM</h4>
+              <p>Statut du prospect mis a jour automatiquement avec toutes les notes de suivi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portails compatibles -->
+  <section class="portals-section section">
+    <div class="container">
+      <h2 class="section-title fade-in">Compatible avec vos sources de leads</h2>
+      <p class="section-subtitle fade-in">
+        L'Agent IA se connecte a vos portails et canaux existants.
+      </p>
+      <div class="portals-grid stagger">
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">SeLoger</div>
+          <div class="portal-card__status">Compatible</div>
+        </div>
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">Leboncoin</div>
+          <div class="portal-card__status">Compatible</div>
+        </div>
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">Logic-Immo</div>
+          <div class="portal-card__status">Compatible</div>
+        </div>
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">Bien'ici</div>
+          <div class="portal-card__status">Compatible</div>
+        </div>
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">Site agence</div>
+          <div class="portal-card__status">Compatible</div>
+        </div>
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">WhatsApp</div>
+          <div class="portal-card__status">Compatible</div>
+        </div>
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">Email</div>
+          <div class="portal-card__status">Compatible</div>
+        </div>
+        <div class="portal-card fade-in">
+          <div class="portal-card__name">Appels (bientot)</div>
+          <div class="portal-card__status">En developpement</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRM compatibles -->
+  <section class="section section--light">
+    <div class="container">
+      <h2 class="section-title fade-in">Integration avec vos logiciels metier</h2>
+      <p class="section-subtitle fade-in">
+        Aucun changement d'outil. L'Agent IA s'adapte a votre environnement.
+      </p>
+      <div class="problems__grid stagger">
+        <div class="problem-card fade-in" style="border-color: rgba(0, 117, 242, 0.3); background: linear-gradient(135deg, rgba(0, 117, 242, 0.1) 0%, rgba(0, 117, 242, 0.02) 100%);">
+          <div class="problem-card__icon" style="background-color: rgba(0, 117, 242, 0.2);">&#128187;</div>
+          <p class="problem-card__text"><strong>Logiciels immobiliers</strong><br>Hektor, Apimo, AC3, Netty, Pericles, et autres solutions metier</p>
+        </div>
+        <div class="problem-card fade-in" style="border-color: rgba(0, 117, 242, 0.3); background: linear-gradient(135deg, rgba(0, 117, 242, 0.1) 0%, rgba(0, 117, 242, 0.02) 100%);">
+          <div class="problem-card__icon" style="background-color: rgba(0, 117, 242, 0.2);">&#128197;</div>
+          <p class="problem-card__text"><strong>Calendriers</strong><br>Google Calendar, Outlook, Calendly pour la gestion des visites</p>
+        </div>
+        <div class="problem-card fade-in" style="border-color: rgba(0, 117, 242, 0.3); background: linear-gradient(135deg, rgba(0, 117, 242, 0.1) 0%, rgba(0, 117, 242, 0.02) 100%);">
+          <div class="problem-card__icon" style="background-color: rgba(0, 117, 242, 0.2);">&#128172;</div>
+          <p class="problem-card__text"><strong>Communication</strong><br>WhatsApp Business, SMS, email via vos comptes existants</p>
+        </div>
+        <div class="problem-card fade-in" style="border-color: rgba(0, 117, 242, 0.3); background: linear-gradient(135deg, rgba(0, 117, 242, 0.1) 0%, rgba(0, 117, 242, 0.02) 100%);">
+          <div class="problem-card__icon" style="background-color: rgba(0, 117, 242, 0.2);">&#128202;</div>
+          <p class="problem-card__text"><strong>Reporting</strong><br>Tableaux de bord personnalises, statistiques de performance</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Temoignage -->
+  <section class="testimonial-immo section">
+    <div class="container">
+      <div class="testimonial-card fade-in">
+        <p class="testimonial-card__quote">
+          "Avant, on perdait au moins 30% des demandes SeLoger parce qu'on ne pouvait pas rappeler assez vite. Aujourd'hui, chaque lead est traite en moins de 2 minutes. Nos negociateurs se concentrent enfin sur leur vrai metier : vendre et accompagner."
+        </p>
+        <p class="testimonial-card__author">Directeur d'agence</p>
+        <p class="testimonial-card__role">Agence independante - 8 collaborateurs (exemple inspire d'un cas reel)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-section__content fade-in">
+        <h2 class="cta-section__title">Pret a transformer votre agence ?</h2>
+        <p class="cta-section__subtitle">
+          Reservez un diagnostic gratuit de 20 minutes. On analyse vos sources de leads, votre process actuel et on vous montre comment l'Agent IA peut s'integrer.
+        </p>
+        <a href="#" onclick="openCalendly(event)" class="btn btn--primary btn--large">
+          Reserver mon diagnostic offert
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Ascen<span>s</span>ia</div>
+          <p class="footer__description">
+            Agents IA sur-mesure pour automatiser vos processus commerciaux et relation client.
+          </p>
+        </div>
+        <div class="footer__column">
+          <h4>Solutions</h4>
+          <div class="footer__links">
+            <a href="solutions.html" class="footer__link">Agents IA commerciaux</a>
+            <a href="solutions.html" class="footer__link">Agents IA relation client</a>
+            <a href="solutions.html" class="footer__link">Agents IA internes</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4>Secteurs</h4>
+          <div class="footer__links">
+            <a href="immobilier.html" class="footer__link">Immobilier</a>
+            <a href="#" class="footer__link">High Ticket (bientot)</a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4>Contact</h4>
+          <div class="footer__links">
+            <a href="contact.html" class="footer__link">Nous contacter</a>
+            <a href="#" onclick="openCalendly(event)" class="footer__link">Prendre RDV</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">2024 Ascensia. Tous droits reserves.</p>
+        <div class="footer__legal">
+          <a href="mentions-legales.html">Mentions legales</a>
+          <a href="mentions-legales.html#confidentialite">Politique de confidentialite</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
