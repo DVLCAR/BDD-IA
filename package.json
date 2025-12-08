@@ -1,0 +1,15 @@
+{
+  "name": "ascensia-website",
+  "version": "1.0.0",
+  "description": "Site web Ascensia - Agence d'automatisation IA",
+  "scripts": {
+    "dev": "serve site -p 3000",
+    "start": "serve site -p 3000"
+  },
+  "keywords": ["ascensia", "ai", "agency", "website"],
+  "author": "Ascensia",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
